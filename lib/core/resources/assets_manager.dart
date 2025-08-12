@@ -1,0 +1,25 @@
+class ImageAssets{
+  static const String base = "assets/images";
+  static const String splashLogo = "$base/splash_logo.png";
+  static const String branding = "$base/branding_image.png";
+  static const String onboarding1 = "$base/onboarding1.png";
+  static const String onboarding2 = "$base/onboarding2.png";
+  static const String onboarding3 = "$base/onboarding3.png";
+  static const String onboarding4 = "$base/onboarding4.png";
+  static const String onboarding5 = "$base/onboarding5.png";
+  static const String islamiLogo = "$base/islami_logo.png";
+  static const String quranTabImage = "$base/quran_tab_image.png";
+  static const String mostRecentCardImage = "$base/most_recent_card_image.png";
+  static const String suraNumBg = "$base/sura_num_bg_image.png";
+  static const String suraDetailsPatternLeft = "$base/sura_details_pattern_left.png";
+  static const String suraDetailsPatternRight = "$base/sura_details_pattern_right.png";
+}
+
+class IconAssets{
+  static const String base= "assets/images";
+  static const String quran = "$base/quran_icon.png";
+  static const String hadith = "$base/hadith_icon.png";
+  static const String sebha = "$base/sebha_icon.png";
+  static const String radio = "$base/radio_icon.png";
+  static const String time = "$base/time_icon.png";
+}
