@@ -17,6 +17,7 @@ class ThemeManager{
           unselectedItemColor: ColorsManager.black
       ),
       inputDecorationTheme: InputDecorationTheme(
+
         prefixIconColor: ColorsManager.gold,
 labelStyle: TextStyle(
   color: ColorsManager.ofWhite,

@@ -1,19 +1,23 @@
 import 'package:flutter/material.dart';
+import 'package:islami_app_hti_sat/core/prefs_manager.dart';
 import 'package:islami_app_hti_sat/core/resources/assets_manager.dart';
 import 'package:islami_app_hti_sat/core/resources/colors_manager.dart';
 import 'package:islami_app_hti_sat/core/resources/constant_manager.dart';
 import 'package:islami_app_hti_sat/core/routes_manager.dart';
+import 'package:islami_app_hti_sat/features/main_layout/tabs/quran/most_recen.dart';
 import 'package:islami_app_hti_sat/models/sura_model.dart';
 
 class QuranItem extends StatelessWidget {
-  const QuranItem({super.key, required this.suraModel});
+  const QuranItem({super.key, required this.suraModel, required this.mostRecentKey});
   final SuraModel suraModel;
+  final GlobalKey<MostRecentState> mostRecentKey;
 
   @override
   Widget build(BuildContext context) {
     return InkWell(
       onTap: () {
-        Navigator.pushNamed(context, RoutesManager.suraDetails, arguments: suraModel);
+         PrefsManager.addSuraIndex(suraModel.suraIndex);
+        Navigator.pushNamed(context, RoutesManager.suraDetails, arguments: SuraDetailsArgs(suraModel: suraModel, mostRecentKey: mostRecentKey));
       },
       child: Padding(
         padding: const EdgeInsets.all(8.0),
@@ -72,4 +76,14 @@ class QuranItem extends StatelessWidget {
       ),
     );
   }
+
+}
+
+
+class SuraDetailsArgs{
+  SuraModel suraModel;
+  GlobalKey<MostRecentState> mostRecentKey;
+
+  SuraDetailsArgs({required this.suraModel, required this.mostRecentKey});
+
 }

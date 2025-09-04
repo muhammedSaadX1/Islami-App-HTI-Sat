@@ -13,7 +13,11 @@ class ImageAssets{
   static const String suraNumBg = "$base/sura_num_bg_image.png";
   static const String suraDetailsPatternLeft = "$base/sura_details_pattern_left.png";
   static const String suraDetailsPatternRight = "$base/sura_details_pattern_right.png";
+  static const String hadithTabBgImage = "$base/hadith_tab_bg_image.png";
+  static const String hadithCardBgImage = "$base/hadith_card_bg_image.png";
+  static const String hadithCardBottomImage = "$base/hadith_card_bottom_image.png";
 }
+
 
 class IconAssets{
   static const String base= "assets/images";

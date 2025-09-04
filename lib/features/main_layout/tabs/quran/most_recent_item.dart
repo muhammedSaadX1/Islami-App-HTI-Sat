@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:islami_app_hti_sat/core/resources/assets_manager.dart';
 import 'package:islami_app_hti_sat/core/resources/colors_manager.dart';
+import 'package:islami_app_hti_sat/models/sura_model.dart';
 
-class MostRecentWidget extends StatelessWidget {
-  const MostRecentWidget({super.key});
+class MostRecentItem extends StatelessWidget {
+  const MostRecentItem({super.key, required this.sura});
+  final SuraModel sura;
 
   @override
   Widget build(BuildContext context) {
@@ -20,9 +22,9 @@ class MostRecentWidget extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.center,
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
-              Text("Al-Fatiha", style: TextStyle(fontSize: 24, color: ColorsManager.black, fontWeight: FontWeight.bold),),
-              Text("الفاتحه", style: TextStyle(fontSize: 24, color: ColorsManager.black, fontWeight: FontWeight.bold),),
-              Text("7 Verses  ", style: TextStyle(fontSize: 14, color: ColorsManager.black, fontWeight: FontWeight.bold),),
+              Text(sura.suraNameEn, style: TextStyle(fontSize: 24, color: ColorsManager.black, fontWeight: FontWeight.bold),),
+              Text(sura.suraNameAr, style: TextStyle(fontSize: 24, color: ColorsManager.black, fontWeight: FontWeight.bold),),
+              Text("${sura.versesNum} Verses  ", style: TextStyle(fontSize: 14, color: ColorsManager.black, fontWeight: FontWeight.bold),),
             ],
           ),
           Image.asset(ImageAssets.mostRecentCardImage)
